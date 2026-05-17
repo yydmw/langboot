@@ -116,4 +116,3 @@ python .\openai_api.py
 本地知识库
 <img src="src/main/resources/assets/use_lk.png" alt="知识库"/>
 <img src="src/main/resources/assets/use_lk2.png" alt="知识库"/>
-🎉 langchain-springboot 项目微信交流群，如果你也对本项目感兴趣，欢迎加入群聊参与讨论交流。如群二维码已过期请扫我的个人二维码拉入群
